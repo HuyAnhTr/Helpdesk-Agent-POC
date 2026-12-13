@@ -1,0 +1,56 @@
+[
+  {
+    "id": "GS-P01",
+    "name": "Chuột không dây Logitech G Pro X Superlight",
+    "category": "chuột",
+    "variant": "Đen",
+    "size": "Tiêu chuẩn (63g)",
+    "price": 2890000,
+    "stock": 12
+  },
+  {
+    "id": "GS-P02",
+    "name": "Tai nghe HyperX Cloud III Wireless",
+    "category": "tai nghe",
+    "variant": "Đỏ Đen",
+    "size": "Over-ear",
+    "price": 3490000,
+    "stock": 0
+  },
+  {
+    "id": "GS-P03",
+    "name": "Bàn phím cơ Keychron Q1 Pro",
+    "category": "bàn phím",
+    "variant": "Xám Carbon - Red Switch",
+    "size": "Layout 75%",
+    "price": 4250000,
+    "stock": 5
+  },
+  {
+    "id": "GS-P04",
+    "name": "Tay cầm chơi game Sony DualSense Edge",
+    "category": "tay cầm chơi game",
+    "variant": "Trắng Đen",
+    "size": "Tiêu chuẩn",
+    "price": 5190000,
+    "stock": 3
+  },
+  {
+    "id": "GS-P05",
+    "name": "RAM Kingston Fury Beast DDR5 32GB (2x16GB)",
+    "category": "ram",
+    "variant": "Đen - RGB 6000MHz",
+    "size": "DIMM Desktop",
+    "price": 2650000,
+    "stock": 8
+  },
+  {
+    "id": "GS-P06",
+    "name": "Cáp sạc nhanh Anker Prime USB-C 240W",
+    "category": "cáp/sạc",
+    "variant": "Bạc Bện Dù",
+    "size": "Dài 1.8m",
+    "price": 590000,
+    "stock": 24
+  }
+]

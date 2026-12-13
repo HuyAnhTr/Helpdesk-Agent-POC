@@ -1,0 +1,47 @@
+[
+  {
+    "order_id": "GS-1001",
+    "phone": "0901234567",
+    "items": ["Chuột không dây Logitech G Pro X Superlight"],
+    "status": "Đang giao hàng",
+    "estimated_delivery": "2026-12-15"
+  },
+  {
+    "order_id": "GS-1002",
+    "phone": "0912345678",
+    "items": ["Bàn phím cơ Keychron Q1 Pro"],
+    "status": "Đã giao thành công",
+    "estimated_delivery": "2026-12-10"
+  },
+  {
+    "order_id": "GS-1003",
+    "phone": "0987654321",
+    "items": [
+      "Tai nghe HyperX Cloud III Wireless",
+      "Cáp sạc nhanh Anker Prime USB-C 240W"
+    ],
+    "status": "Đang chuẩn bị hàng",
+    "estimated_delivery": "2026-12-16"
+  },
+  {
+    "order_id": "GS-1004",
+    "phone": "0933445566",
+    "items": ["Tay cầm chơi game Sony DualSense Edge"],
+    "status": "Đã hủy theo yêu cầu khách hàng",
+    "estimated_delivery": "Không áp dụng"
+  },
+  {
+    "order_id": "GS-1005",
+    "phone": "0977889900",
+    "items": ["RAM Kingston Fury Beast DDR5 32GB (2x16GB)"],
+    "status": "Đang xử lý đổi trả bảo hành",
+    "estimated_delivery": "2026-12-18"
+  },
+  {
+    "order_id": "GS-1006",
+    "phone": "0905556677",
+    "items": ["Chuột không dây Logitech G Pro X Superlight"],
+    "status": "Chờ đơn vị vận chuyển lấy hàng",
+    "estimated_delivery": "2026-12-17"
+  }
+]
