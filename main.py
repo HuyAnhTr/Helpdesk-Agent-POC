@@ -186,4 +186,10 @@ def run_agent(user_message: str, max_steps: int = 5, max_repeats: int = 2) -> st
 
 
 if __name__ == "__main__":
-    run_agent("Kiểm tra giúp mình đơn hàng GS-1001 đang tới đâu rồi?")
+    test_queries = [
+        "Mình đặt hàng bằng số 0901234567, kiểm tra giúp mình đơn đang tới đâu rồi?",
+        "Shop kiểm tra giúp mình tai nghe HyperX Cloud III Wireless và bàn phím Keychron Q1 Pro còn hàng không?",
+        "Đơn GS-1002 mình đã nhận nhưng bàn phím bị kẹt nút, chính sách đổi trả bảo hành của GearS như thế nào?"
+    ]
+    for query in test_queries:
+        run_agent(query)
